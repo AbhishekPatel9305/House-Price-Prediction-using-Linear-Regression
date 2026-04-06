@@ -1,4 +1,4 @@
-# SCT_ML_1-# 🏠 House Price Prediction using Linear Regression
+🏠 House Price Prediction using Linear Regression
 
 This project implements a simple linear regression model to predict house prices based on:
 - Square footage (`GrLivArea`)

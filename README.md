@@ -1,23 +1,53 @@
-🏠 House Price Prediction using Linear Regression
+# House Price Prediction Using Linear Regression
 
-This project implements a simple linear regression model to predict house prices based on:
-- Square footage (`GrLivArea`)
-- Number of bedrooms (`BedroomAbvGr`)
-- Number of bathrooms (`FullBath`)
+A machine learning project that predicts residential sale prices using a linear regression baseline and structured housing data. The repository focuses on core data preparation, feature selection, model training, and evaluation in a simple, readable workflow.
 
-## 📊 Dataset
-- Source: Ames Housing dataset (`train.csv`)
-- Target: `SalePrice`
+## Overview
 
-## 🔧 Technologies Used
+This project uses selected numerical housing features to estimate `SalePrice` from the Ames housing dataset. It is designed as a practical introduction to supervised learning with regression.
+
+## Features Used
+
+- `GrLivArea`
+- `BedroomAbvGr`
+- `FullBath`
+
+## Tech Stack
+
 - Python
 - Pandas
 - Scikit-learn
 
-## 📈 Model Evaluation
-- **RMSE:** ~52,976
-- **R² Score:** ~0.634
+## Model Performance
 
-## 📁 Files
-- `house_price_prediction.py`: Code to train and evaluate the model
-- `train.csv`: Dataset (add this file manually)
+- RMSE: approximately 52,976
+- R^2 Score: approximately 0.634
+
+## Repository Contents
+
+- `house_price_prediction.py` - training and evaluation script
+- `train.csv` - input dataset file
+- `README.md` - project overview and usage notes
+
+## How To Run
+
+```bash
+pip install pandas scikit-learn
+python house_price_prediction.py
+```
+
+## Learning Focus
+
+This project demonstrates:
+
+- basic regression modeling
+- feature-based price prediction
+- model evaluation with RMSE and R^2
+- practical use of Python for applied machine learning
+
+## Future Improvements
+
+- add data visualization and feature correlation analysis
+- compare linear regression with tree-based models
+- add train/test configuration and reproducibility controls
+- package the workflow into a notebook or small web app

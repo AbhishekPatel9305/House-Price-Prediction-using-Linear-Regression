@@ -2,9 +2,9 @@
 
 A machine learning project that predicts residential sale prices using a linear regression baseline and structured housing data. The repository focuses on core data preparation, feature selection, model training, and evaluation in a simple, readable workflow.
 
-## Overview
+## About
 
-This project uses selected numerical housing features to estimate `SalePrice` from the Ames housing dataset. It is designed as a practical introduction to supervised learning with regression.
+This project uses selected numerical housing features to estimate `SalePrice` from the Ames housing dataset. It is designed as a practical introduction to supervised learning with regression and demonstrates a simple baseline approach before moving to more advanced models.
 
 ## Features Used
 

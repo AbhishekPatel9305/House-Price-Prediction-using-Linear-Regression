@@ -28,3 +28,14 @@ streamlit run app.py
 ```bash
 pytest -v
 ```
+
+## Deployment
+
+- **Streamlit Community Cloud (free):** [Deploy app.py](https://share.streamlit.io/deploy?repository=AbhishekPatel9305/House-Price-Prediction-using-Linear-Regression&branch=main&mainModule=app.py)
+- **Render (Docker):** [Deploy to Render](https://render.com/deploy?repo=https://github.com/AbhishekPatel9305/House-Price-Prediction-using-Linear-Regression)
+- **Local Docker:**
+
+```bash
+docker build -t homevalue-studio .
+docker run --rm -p 8501:8501 homevalue-studio
+```

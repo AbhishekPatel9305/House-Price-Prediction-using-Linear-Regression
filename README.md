@@ -1,53 +1,30 @@
-# House Price Prediction Using Linear Regression
+# HomeValue Studio — End-to-End Real Estate Valuation
 
-A machine learning project that predicts residential sale prices using a linear regression baseline and structured housing data. The repository focuses on core data preparation, feature selection, model training, and evaluation in a simple, readable workflow.
+Leak-free machine learning pipeline and interactive **Streamlit valuation app** for residential real estate pricing.
 
-## About
+## What's Inside
+- **Leak-free multi-model benchmark (`src/housing/train.py`):** 5-fold cross-validation comparing `LinearRegression`, `Ridge (log-target)`, `RandomForest (log-target)`, and `HistGradientBoosting (log-target)` with `ColumnTransformer` imputation, scaling, and one-hot encoding.
+- **Domain feature engineering (`src/housing/features.py`):** `TotalSF`, `TotalBath`, `HouseAge`, `YearsSinceRemod`, `IsRemodeled`, and `QualityXArea`.
+- **Interactive Streamlit UI (`app.py`):**
+  - Single-home estimator with **80% confidence interval** and neighborhood comparison
+  - 5-fold CV leaderboard + permutation feature importance chart
+  - Market analytics by neighborhood
+  - **Batch CSV valuation** with template download and scored CSV export
+  - Optional upload for any real Kaggle Ames-compatible `train.csv`
+- **Automated CI & tests:** `pytest` unit/integration suite verified via GitHub Actions.
 
-This project uses selected numerical housing features to estimate `SalePrice` from the Ames housing dataset. It is designed as a practical introduction to supervised learning with regression and demonstrates a simple baseline approach before moving to more advanced models.
+> **Dataset note:** The previous `train.csv` file in this repository was accidentally populated with git command text. It has been replaced by a deterministic Ames-inspired sample dataset generator (`src/housing/data.py`), and users can upload any real Ames `train.csv` directly via `--data` or the Streamlit sidebar.
 
-## Features Used
-
-- `GrLivArea`
-- `BedroomAbvGr`
-- `FullBath`
-
-## Tech Stack
-
-- Python
-- Pandas
-- Scikit-learn
-
-## Model Performance
-
-- RMSE: approximately 52,976
-- R^2 Score: approximately 0.634
-
-## Repository Contents
-
-- `house_price_prediction.py` - training and evaluation script
-- `train.csv` - input dataset file
-- `README.md` - project overview and usage notes
-
-## How To Run
+## Quickstart
 
 ```bash
-pip install pandas scikit-learn
+pip install -r requirements.txt
 python house_price_prediction.py
+streamlit run app.py
 ```
 
-## Learning Focus
+## Run Tests
 
-This project demonstrates:
-
-- basic regression modeling
-- feature-based price prediction
-- model evaluation with RMSE and R^2
-- practical use of Python for applied machine learning
-
-## Future Improvements
-
-- add data visualization and feature correlation analysis
-- compare linear regression with tree-based models
-- add train/test configuration and reproducibility controls
-- package the workflow into a notebook or small web app
+```bash
+pytest -v
+```
